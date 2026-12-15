@@ -1,7 +1,7 @@
 {
-  "latest": "0.4.233",
-  "released_at": "2026-11-28",
-  "notes": "0.4.233: sửa lỗi module đã TẮT vẫn giữ cổng firewall, làm module đang BẬT dùng chung cổng đó không truy cập được; giờ module tắt không sinh luật firewall nào, nhả cổng cho module đang chạy.",
+  "latest": "0.4.234",
+  "released_at": "2026-12-16",
+  "notes": "0.4.234: thêm Import MikroTik trong tab Clients, hỗ trợ chọn file/dán lease RouterOS, đổi dải IP, sửa và xử lý xung đột trước khi áp dụng; danh sách tự cập nhật sau khi nhập, không cần F5.",
   "asset_pattern": "*.zip",
   "iso_asset_pattern": "*.iso",
   "iso_sha256_asset_pattern": "*.iso.sha256"

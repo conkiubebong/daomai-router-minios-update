@@ -10,6 +10,12 @@ nguồn nằm ở [daomai-router-minios](https://github.com/conkiubebong/daomai-
 (có thể riêng tư), còn repo này luôn công khai để router đang chạy ngoài thực tế
 có thể tự kiểm tra và cài bản mới.
 
+## Bản 0.4.234
+
+- Import lease MikroTik trực tiếp trong tab **Clients** bằng file hoặc nội dung dán từ lệnh `/ip dhcp-server lease print detail file=dhcp-leases.txt`.
+- Xem trước, đổi đầu mạng, sửa tên/IP/MAC, chọn đường ra (mặc định **No internet**) và xử lý IP trùng trước khi áp dụng.
+- Danh sách thiết bị tự làm mới sau khi nhập, không cần tải lại trang.
+
 ## 1. Cài đặt
 
 ### Cần chuẩn bị

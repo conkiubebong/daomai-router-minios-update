@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.234 - 2026-12-16
+
+Import lease MikroTik trực tiếp trong tab Clients, có xem trước và xử lý xung đột.
+**Kèm ISO đầy đủ + gói cập nhật nóng.**
+
+- **Import MikroTik.** Popup có sẵn lệnh `/ip dhcp-server lease print detail file=dhcp-leases.txt`, cho phép copy lệnh, chọn file hoặc dán nội dung lease RouterOS rồi xem trước trước khi nhập.
+- Có thể đổi đầu mạng sang dải LAN hiện tại, chọn đường ra Internet (mặc định **No internet**), sửa tên/IP/MAC, xoá từng dòng và chọn ghi đè các IP đã có. Dòng không trùng màu xanh, dòng trùng màu đỏ; các dòng đã chỉnh sửa được áp dụng ở bước xác nhận cuối.
+- Sau khi nhập, tab Clients và trạng thái runtime được làm mới ngay, không cần F5.
+
 ## v0.4.233 - 2026-11-28
 
 Sửa lỗi module đã tắt vẫn giữ cổng firewall.

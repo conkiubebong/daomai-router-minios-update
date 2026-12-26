@@ -1,7 +1,7 @@
 {
-  "latest": "0.4.234",
-  "released_at": "2026-12-16",
-  "notes": "0.4.234: thêm Import MikroTik trong tab Clients, hỗ trợ chọn file/dán lease RouterOS, đổi dải IP, sửa và xử lý xung đột trước khi áp dụng; danh sách tự cập nhật sau khi nhập, không cần F5.",
+  "latest": "0.4.235",
+  "released_at": "2026-12-25",
+  "notes": "0.4.235: sửa lỗi lưu PPPoE báo trùng tên, máy trong LAN dùng được cổng NAT của proxy, giữ đường ra khi cân bằng tải hồi phục, sửa phân bổ CPU trên router trên 32 CPU. Chỉ có gói cập nhật nóng, không kèm ISO.",
   "asset_pattern": "*.zip",
   "iso_asset_pattern": "*.iso",
   "iso_sha256_asset_pattern": "*.iso.sha256"

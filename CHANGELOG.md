@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.4.235 - 2026-12-25
+
+Sửa lỗi lưu PPPoE và dùng cổng NAT của proxy từ mạng nội bộ.
+**Chỉ có gói cập nhật nóng (ZIP), không kèm ISO.**
+
+- **Lưu PPPoE báo "pppoe account name already exists".** Bản ghi PPPoE cũ không còn đường ra không chặn việc lưu nữa; xoá đường ra sẽ xoá luôn tài khoản PPPoE đi kèm; tên mặc định của phiên mới tự chọn số còn trống.
+- **Máy trong LAN dùng được cổng NAT của proxy** (ví dụ 13001/14001) qua IP công cộng của router, khi NAT loopback đang bật (mặc định). Không áp dụng nếu nhà mạng dùng CGNAT.
+- **Cân bằng tải:** luồng kết nối giữ nguyên đường ra khi một WAN hồi phục.
+- **Router trên 32 CPU:** sửa mặt nạ phân bổ CPU.
+
 ## v0.4.234 - 2026-12-16
 
 Import lease MikroTik trực tiếp trong tab Clients, có xem trước và xử lý xung đột.

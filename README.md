@@ -10,6 +10,14 @@ nguồn nằm ở [daomai-router-minios](https://github.com/conkiubebong/daomai-
 (có thể riêng tư), còn repo này luôn công khai để router đang chạy ngoài thực tế
 có thể tự kiểm tra và cài bản mới.
 
+## Bản 0.4.235
+
+Chỉ có gói cập nhật nóng (ZIP), không kèm ISO. Muốn cài mới thì dùng ISO 0.4.234 rồi cập nhật.
+
+- Sửa lỗi lưu PPPoE báo "pppoe account name already exists" do bản ghi cũ còn sót.
+- Máy trong LAN dùng được cổng NAT của proxy qua IP công cộng của router khi NAT loopback bật.
+- Cân bằng tải giữ nguyên đường ra của kết nối khi một WAN hồi phục; sửa phân bổ CPU trên router trên 32 CPU.
+
 ## Bản 0.4.234
 
 - Import lease MikroTik trực tiếp trong tab **Clients** bằng file hoặc nội dung dán từ lệnh `/ip dhcp-server lease print detail file=dhcp-leases.txt`.

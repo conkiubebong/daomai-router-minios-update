@@ -10,6 +10,16 @@ nguồn nằm ở [daomai-router-minios](https://github.com/conkiubebong/daomai-
 (có thể riêng tư), còn repo này luôn công khai để router đang chạy ngoài thực tế
 có thể tự kiểm tra và cài bản mới.
 
+## Bản 0.4.236
+
+Chỉ có gói cập nhật nóng (ZIP), không kèm ISO. Muốn cài mới thì dùng ISO 0.4.234 rồi cập nhật.
+
+- **Cổng module web (1550) phải đăng nhập.** Trước đây mọi máy trong LAN xem được danh sách module và mở được giao diện của chúng, kể cả Web Terminal. Nay trang danh sách và mọi module đều đòi mật khẩu admin router; nhập sai nhiều lần bị khoá tạm và ghi vào nhật ký bảo mật.
+- **Sau khi cập nhật, cần làm ngay:** nếu có thiết bị tự gọi vào module qua cổng 1550, đăng nhập rồi bấm **Mở** cho module đó ở trang danh sách. Mặc định tất cả đều khoá.
+- **Tab Logs:** xem IP nào đang truy cập dịch vụ nào của router, chặn hoặc bỏ chặn IP (IP bị chặn không vào được router).
+- **Chống ngập kết nối** bật sẵn: tối đa 100 kết nối mới mỗi giây cho một IP vào các cổng quản trị. Tắt được trong tab Logs.
+- Nên đổi mật khẩu admin nếu còn là mặc định.
+
 ## Bản 0.4.235
 
 Chỉ có gói cập nhật nóng (ZIP), không kèm ISO. Muốn cài mới thì dùng ISO 0.4.234 rồi cập nhật.

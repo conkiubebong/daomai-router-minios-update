@@ -1,7 +1,7 @@
 {
-  "latest": "0.4.235",
-  "released_at": "2026-12-25",
-  "notes": "0.4.235: sửa lỗi lưu PPPoE báo trùng tên, máy trong LAN dùng được cổng NAT của proxy, giữ đường ra khi cân bằng tải hồi phục, sửa phân bổ CPU trên router trên 32 CPU. Chỉ có gói cập nhật nóng, không kèm ISO.",
+  "latest": "0.4.236",
+  "released_at": "2026-12-27",
+  "notes": "0.4.236: cổng module web (1550) phải đăng nhập bằng mật khẩu admin (module cho thiết bị tự gọi cần bấm Mở), tab Logs có danh sách truy cập và chặn IP, chống ngập kết nối. Chỉ có gói cập nhật nóng, không kèm ISO.",
   "asset_pattern": "*.zip",
   "iso_asset_pattern": "*.iso",
   "iso_sha256_asset_pattern": "*.iso.sha256"

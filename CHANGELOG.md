@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.4.236 - 2026-12-27
+
+Khoá cổng module web và thêm chặn IP trong tab Logs.
+**Chỉ có gói cập nhật nóng (ZIP), không kèm ISO.**
+
+- **Cổng module web (1550) phải đăng nhập.** Trước đây mọi máy trong LAN xem được danh sách module và mở được giao diện của chúng, kể cả Web Terminal. Nay trang danh sách và mọi module đều đòi mật khẩu admin router; nhập sai nhiều lần bị khoá tạm và ghi vào nhật ký bảo mật.
+- **Sau khi cập nhật, cần làm ngay:** nếu có thiết bị tự gọi vào module qua cổng 1550, đăng nhập rồi bấm **Mở** cho module đó ở trang danh sách. Mặc định tất cả đều khoá.
+- **Tab Logs:** xem IP nào đang truy cập dịch vụ nào của router, chặn hoặc bỏ chặn IP (IP bị chặn không vào được router).
+- **Chống ngập kết nối** bật sẵn: tối đa 100 kết nối mới mỗi giây cho một IP vào các cổng quản trị. Tắt được trong tab Logs.
+- Nên đổi mật khẩu admin nếu còn là mặc định.
+
 ## v0.4.235 - 2026-12-25
 
 Sửa lỗi lưu PPPoE và dùng cổng NAT của proxy từ mạng nội bộ.
